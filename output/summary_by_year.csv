@@ -1,0 +1,5 @@
+year,sentences_scanned,place_and_facility,facility_only,place_only,fac_kernkraftwerk,fac_atomkraftwerk,fac_schneller bruter,fac_wiederaufarbeitungsanlage,fac_waa,place_wackersdorf,place_wyhl,place_kalkar
+2010,1000000,2,3486,8,282,3238,3,21,4,6,0,4
+2011,1000000,6,5252,11,563,4758,6,29,1,5,5,7
+2022,1000000,0,2540,49,274,2305,0,0,0,1,21,27
+2025,1000000,2,1541,51,106,1447,0,1,1,7,26,20
